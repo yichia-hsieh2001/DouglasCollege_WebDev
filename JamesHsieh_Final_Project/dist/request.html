@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Order or inquiry | Side A Records</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html">Side A Records</a>
+        <nav aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="records.html">Records</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="wrap">
+      <p class="back">
+        <a id="return" href="records.html">Back to records</a>
+      </p>
+      <section id="request" hidden>
+        <div class="page-title">
+          <p class="kicker">Class project demo</p>
+          <h1 id="heading"></h1>
+        </div>
+        <div class="request-grid">
+          <aside class="selected">
+            <img id="cover" alt="" />
+            <div>
+              <strong id="title"></strong>
+              <p id="artist-name"></p>
+              <p id="price"></p>
+            </div>
+          </aside>
+          <div>
+            <form id="order-form" hidden>
+              <fieldset>
+                <legend>Order details</legend>
+                <label for="quantity">Quantity (1–9)</label>
+                <input
+                  id="quantity"
+                  type="number"
+                  min="1"
+                  max="9"
+                  step="1"
+                  value="1"
+                  required
+                />
+                <p>Total <output id="total" for="quantity"></output></p>
+                <p>
+                  This practice order does not take payment or reserve stock.
+                </p>
+                <button>Confirm demo order</button>
+              </fieldset>
+            </form>
+            <form id="inquiry-form" hidden>
+              <fieldset>
+                <legend>Record inquiry</legend>
+                <label for="question">Your question</label>
+                <textarea
+                  id="question"
+                  rows="5"
+                  maxlength="500"
+                  required
+                ></textarea>
+                <p id="error" role="alert"></p>
+                <p>This practice form will not send a message.</p>
+                <button>Submit demo inquiry</button>
+              </fieldset>
+            </form>
+            <section id="receipt" tabindex="-1" hidden>
+              <h2 id="result"></h2>
+              <p id="summary"></p>
+              <p id="status"></p>
+              <a href="records.html">Continue browsing</a>
+            </section>
+          </div>
+        </div>
+      </section>
+      <p id="missing" hidden>
+        Select a record to start an order or inquiry.
+        <a href="records.html">Browse the catalogue</a>.
+      </p>
+    </main>
+    <footer>
+      <div class="wrap bar">
+        <span>Side A Records</span>
+        <span> <a href="credits.md">Media credits</a></span>
+      </div>
+    </footer>
+    <script src="data.js"></script>
+    <script src="selected.js"></script>
+    <script src="request.js"></script>
+  </body>
+</html>

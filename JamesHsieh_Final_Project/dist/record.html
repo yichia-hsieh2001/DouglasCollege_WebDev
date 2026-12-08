@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Record details | Side A Records</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html">Side A Records</a>
+        <nav aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="records.html">Records</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="wrap">
+      <p class="back">
+        <a href="records.html">All records</a>
+      </p>
+      <div id="detail" class="split" hidden>
+        <img class="large-cover" id="cover" alt="" />
+        <section class="record-info">
+          <p class="kicker" id="artist-name"></p>
+          <h1 id="title"></h1>
+          <p class="price" id="price"></p>
+          <dl>
+            <dt>Original release year</dt>
+            <dd id="year"></dd>
+            <dt>Genre</dt>
+            <dd id="style"></dd>
+            <dt>Condition</dt>
+            <dd>New vinyl</dd>
+          </dl>
+          <p id="description"></p>
+          <p>
+            <a id="source">Release information</a>
+          </p>
+          <div class="listen">
+            <h2>Listening room</h2>
+            <p id="track"></p>
+            <audio id="sample" controls preload="none" aria-labelledby="track">
+              Your browser does not support audio previews.
+            </audio>
+            <p class="music-links">
+              <a id="apple">Listen on Apple Music</a>
+              <a id="listen">Watch on YouTube</a>
+            </p>
+          </div>
+          <div class="actions">
+            <a class="button" id="order">Place a demo order</a>
+            <a class="button secondary" id="ask">Ask about this record</a>
+          </div>
+        </section>
+      </div>
+      <p id="missing" hidden>
+        Record not found. <a href="records.html">Browse the catalogue</a>.
+      </p>
+    </main>
+    <footer>
+      <div class="wrap bar">
+        <span>Side A Records</span>
+        <span> <a href="credits.md">Media credits</a></span>
+      </div>
+    </footer>
+    <script src="data.js"></script>
+    <script src="selected.js"></script>
+    <script src="details.js"></script>
+  </body>
+</html>
